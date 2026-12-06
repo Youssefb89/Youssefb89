@@ -23,9 +23,11 @@ Software Systems Engineering student at the University of Regina (graduating Apr
 ## Awards
 
 - 1st place, GATE Healthtech Innovation Challenge
-- Regina Engineering Competition, Innovative Design
+- 1st place, Regina Engineering Competition, Innovative Design
 - 1st place and two awards, Enactus Regina Pitch Competition
 
 ## About me
 
 Based in Regina, Saskatchewan. I work in English and Arabic.
+
+[LinkedIn](https://www.linkedin.com/in/youssef-abdelaziz7/)
