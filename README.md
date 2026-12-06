@@ -9,14 +9,17 @@ Software Systems Engineering student at the University of Regina (graduating Apr
 
 ## Projects
 
-- **[Hockey League Simulator](https://github.com/Youssefb89/ense-375-Lab-2026-lab4)**: Java 17 and Maven. Simulates games between the Original Six NHL teams from CSV rosters, with JUnit 5 tests and JaCoCo coverage checks.
-- **[HopIn](https://github.com/Youssefb89/HopIn)**: Campus carpooling app for University of Regina students. Group project documentation for ENSE 281: MVP scope, system design and scrum check-ins.
+- **[Hockey League Simulator](https://github.com/Youssefb89/hockey-league-simulator)**: Java 17 and Maven. Simulates games between the Original Six NHL teams from CSV rosters, with JUnit 5 tests and JaCoCo coverage checks.
+- **[University System Refactor](https://github.com/Youssefb89/university-system-refactor)**: Java. A staged, behavior-preserving refactor of a legacy student-records system into focused service classes.
+- **[Basys-3 Digital Lock](https://github.com/Youssefb89/basys3-digital-lock)**: VHDL. A two-player combination lock game for the Digilent Basys-3 FPGA board, with button synchronization and a multiplexed seven-segment display.
+- **[HopIn](https://github.com/Youssefb89/HopIn)**: Campus carpooling app for University of Regina students. Project documentation: MVP scope, system design and scrum check-ins.
+- **[UX Design Portfolio](https://github.com/Youssefb89/ux-design-portfolio)**: User story maps, sitemaps, Figma wireframes and prototypes, and a WordPress build.
 
 ## Stack
 
-**Languages:** Python, TypeScript, Java, C/C++, SQL, HTML/CSS, JavaScript
+**Languages:** Python, TypeScript, Java, C/C++, SQL, VHDL, HTML/CSS, JavaScript
 
-**Cloud and tools:** Azure, Azure CLI, Git, Maven, JUnit
+**Cloud and tools:** Azure, Azure CLI, Git, Maven, JUnit, Figma
 
 **Practices:** Agile/Scrum, TDD, system design
 
