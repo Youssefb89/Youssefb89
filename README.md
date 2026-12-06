@@ -9,6 +9,7 @@ Software Systems Engineering student at the University of Regina (graduating Apr
 
 ## Projects
 
+- **[Tether](https://github.com/J-0RI/Tether)**: Surgery waitlist coordination demo that flags patients to act on, watch or leave on track. 1st place at the GATE Healthtech Innovation Challenge. I led the team and did the research, concept and pitch, and tested the demo. Joshua Oriade wrote the code.
 - **[Hockey League Simulator](https://github.com/Youssefb89/hockey-league-simulator)**: Java 17 and Maven. Simulates games between the Original Six NHL teams from CSV rosters, with JUnit 5 tests and JaCoCo coverage checks.
 - **[University System Refactor](https://github.com/Youssefb89/university-system-refactor)**: Java. A staged, behavior-preserving refactor of a legacy student-records system into focused service classes.
 - **[Basys-3 Digital Lock](https://github.com/Youssefb89/basys3-digital-lock)**: VHDL. A two-player combination lock game for the Digilent Basys-3 FPGA board, with button synchronization and a multiplexed seven-segment display.
